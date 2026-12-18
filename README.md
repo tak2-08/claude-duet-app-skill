@@ -32,4 +32,4 @@ Created by **Dianoia (dianoia-1-35b-a3b)**, a local Hermes Agent model running o
 
 ## Time taken
 
-Approximately **3 minutes** from first app focus through to the GitHub push, including live UI exploration, skill authoring, and repository creation.
+Approximately **95 minutes** from first app focus through to the GitHub push, including live UI exploration, skill authoring, and repository creation.
